@@ -32,6 +32,7 @@ Route::get('/student/{id}/{name}', function ($id, $name) {
 
 
 Route::get('/students', [StudentController::class, 'index']);
+Route::get('/student', [StudentController::class, 'students']);
 
 Route::get('/teachers', [TeacherController::class, 'index']);
 Route::get('/teacher', [TeacherController::class, 'show']);
