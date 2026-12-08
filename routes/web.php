@@ -2,7 +2,7 @@
 
 use App\Http\Controllers\StudentController;
 use Illuminate\Support\Facades\Route;
-use App\Http\Controllers\TeacherController; 
+use App\Http\Controllers\TeacherController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -31,6 +31,7 @@ Route::get('/student/{id}/{name}', function ($id, $name) {
 })->name('student');
 
 
-Route::get('/students', [StudentController::class,'index']);
+Route::get('/students', [StudentController::class, 'index']);
 
-Route::get('/teachers', [TeacherController::class,'index']);
+Route::get('/teachers', [TeacherController::class, 'index']);
+Route::get('/teacher', [TeacherController::class, 'show']);

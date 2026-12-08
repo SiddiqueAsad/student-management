@@ -9,4 +9,7 @@ class TeacherController extends Controller
     public function index(){
     return "Welcome to Teacher Controller"; 
     }
+    public function show(){
+        return "Teacher";
+    }
 }
