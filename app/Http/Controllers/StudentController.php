@@ -6,10 +6,12 @@ use Illuminate\Http\Request;
 
 class StudentController extends Controller
 {
-    public function index(){
-        $name = "Eren";
-        $course = "Laravel";
-        $marks = 85;
-        return view("students.index", compact('name', 'course', 'marks'));
+    public function index()
+    {
+        return view("students.index", [
+            'name' => 'Erwin',
+            'course' => 'laravel',
+            'marks' => 85
+        ]);
     }
 }
